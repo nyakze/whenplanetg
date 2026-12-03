@@ -50,3 +50,4 @@ tmp/
 
 # OS files
 Thumbs.db
+.deploy/

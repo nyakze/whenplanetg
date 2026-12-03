@@ -205,3 +205,9 @@ Currently no test framework is configured. To test:
 1. Run `npm run build` to compile
 2. Run `npm start` to start locally
 3. Use `/debug`, `/testnotif`, and `/notable` bot commands for manual verification
+
+## Deploy safety
+
+Deploy only this repository with `./deploy.sh`. Never run `ssh deploy-*`, never
+use another project's deploy key, and never deploy another project. If a task
+seems to require another project, stop and ask the user.
