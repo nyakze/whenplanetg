@@ -1,7 +1,10 @@
 # AGENTS.md
 
-Guidelines for AI agents working on the WhenPlane Telegram Bot codebase.
+## Deployment
 
+Deploy and status are run by the user through the root-owned wrappers on
+the host. Do not run them from this project checkout. GitHub access from
+this checkout is fetch-only; ask the user to push changes.
 ## Project Overview
 
 A Node.js/TypeScript Telegram bot that monitors WAN Show live status across YouTube, Floatplane, and Twitch, notifying subscribers when it actually goes live. Also supports opt-in notifications for notable LTT-related streamers.
